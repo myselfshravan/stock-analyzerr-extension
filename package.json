@@ -1,0 +1,14 @@
+{
+  "name": "stock-analyzerr-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-click AI stock analysis: extract Groww stock data and auto-analyze it in ChatGPT",
+  "license": "MIT",
+  "scripts": {
+    "lint": "for f in background.js scripts/*.js popup/*.js; do node --check \"$f\" || exit 1; done",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
