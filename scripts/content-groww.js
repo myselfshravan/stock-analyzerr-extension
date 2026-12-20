@@ -29,7 +29,7 @@ async function handleExtraction(sendResponse) {
       });
     }
 
-    const stockData = window.extractGrowwStockData();
+    const stockData = await window.extractGrowwStockData();
 
     await chrome.storage.local.set({
       growwStockData: stockData,
@@ -113,7 +113,7 @@ async function performAutoCache() {
     setTimeout(async () => {
       try {
         if (typeof window.extractGrowwStockData === "function") {
-          const stockData = window.extractGrowwStockData();
+          const stockData = await window.extractGrowwStockData();
           await chrome.storage.local.set({
             growwStockData: stockData,
             lastExtracted: Date.now(),

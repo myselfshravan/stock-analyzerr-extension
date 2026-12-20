@@ -33,12 +33,12 @@
   "content_scripts": [
     {
       "matches": ["https://groww.in/stocks/*"],
-      "js": ["scripts/content-groww.js", "scripts/fab-injector.js"],
+      "js": ["scripts/yaml.js", "scripts/content-groww.js", "scripts/fab-injector.js"],
       "run_at": "document_end"
     },
     {
       "matches": ["https://chatgpt.com/*"],
-      "js": ["scripts/content-chatgpt.js"],
+      "js": ["scripts/yaml.js", "scripts/content-chatgpt.js"],
       "run_at": "document_end"
     }
   ],
